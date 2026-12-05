@@ -32,7 +32,7 @@
           "codex"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 1693
+          "npm_weekly_downloads": 1567
         }
       },
       "versions": [
@@ -751,10 +751,20 @@
           "image-generation"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 9969
+          "npm_weekly_downloads": 9505
         }
       },
       "versions": [
+        {
+          "version": "3.2.39",
+          "publishTimestamp": 1796476959,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.2 <0.2.3-0"
+          }
+        },
         {
           "version": "3.2.38",
           "publishTimestamp": 1796222718,
@@ -2462,7 +2472,7 @@
           "webrtc"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 30680
+          "npm_weekly_downloads": 29681
         }
       },
       "versions": [
@@ -3330,7 +3340,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 1414
+          "npm_weekly_downloads": 1325
         }
       }
     },
@@ -3360,10 +3370,30 @@
           "credits"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 35205
+          "npm_weekly_downloads": 33141
         }
       },
       "versions": [
+        {
+          "version": "5.38.1",
+          "publishTimestamp": 1796471295,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "5.38.0",
+          "publishTimestamp": 1796458675,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "5.37.0",
           "publishTimestamp": 1796398625,
