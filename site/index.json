@@ -32,10 +32,20 @@
           "codex"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 1511
+          "npm_weekly_downloads": 1662
         }
       },
       "versions": [
+        {
+          "version": "0.2.0-alpha.18",
+          "publishTimestamp": 1796620870,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.3 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || >=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0-alpha.17",
           "publishTimestamp": 1796562431,
@@ -761,7 +771,7 @@
           "image-generation"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 8821
+          "npm_weekly_downloads": 8052
         }
       },
       "versions": [
@@ -2492,7 +2502,7 @@
           "webrtc"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 29225
+          "npm_weekly_downloads": 28686
         }
       },
       "versions": [
@@ -3360,7 +3370,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 1275
+          "npm_weekly_downloads": 1186
         }
       }
     },
@@ -3390,10 +3400,30 @@
           "credits"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 33356
+          "npm_weekly_downloads": 33876
         }
       },
       "versions": [
+        {
+          "version": "5.38.5",
+          "publishTimestamp": 1796649619,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "5.38.4",
+          "publishTimestamp": 1796630189,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "5.38.3",
           "publishTimestamp": 1796537115,
