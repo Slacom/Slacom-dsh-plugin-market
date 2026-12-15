@@ -32,7 +32,7 @@
           "codex"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 2701
+          "npm_weekly_downloads": 2956
         }
       },
       "versions": [
@@ -801,10 +801,20 @@
           "image-generation"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 7394
+          "npm_weekly_downloads": 9767
         }
       },
       "versions": [
+        {
+          "version": "3.3.3",
+          "publishTimestamp": 1797310882,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.2 <0.2.3-0"
+          }
+        },
         {
           "version": "3.3.2",
           "publishTimestamp": 1797270741,
@@ -2562,7 +2572,7 @@
           "webrtc"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 30894
+          "npm_weekly_downloads": 40544
         }
       },
       "versions": [
@@ -3450,7 +3460,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 923
+          "npm_weekly_downloads": 1031
         }
       }
     },
@@ -3480,10 +3490,20 @@
           "credits"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 41616
+          "npm_weekly_downloads": 49783
         }
       },
       "versions": [
+        {
+          "version": "5.40.1",
+          "publishTimestamp": 1797324763,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.4.0-0"
+          }
+        },
         {
           "version": "5.40.0",
           "publishTimestamp": 1797264112,
