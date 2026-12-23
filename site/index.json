@@ -32,7 +32,7 @@
           "codex"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 3210
+          "npm_weekly_downloads": 2530
         }
       },
       "versions": [
@@ -826,7 +826,7 @@
           "skydive"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 13856
+          "npm_weekly_downloads": 12126
         }
       },
       "versions": [
@@ -2657,7 +2657,7 @@
           "webrtc"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 40089
+          "npm_weekly_downloads": 37633
         }
       },
       "versions": [
@@ -3565,7 +3565,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 2140
+          "npm_weekly_downloads": 2123
         }
       }
     },
@@ -3595,7 +3595,7 @@
           "credits"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 66019
+          "npm_weekly_downloads": 59685
         }
       },
       "versions": [
