@@ -871,6 +871,26 @@
       },
       "versions": [
         {
+          "version": "3.6.9",
+          "publishTimestamp": 1798404945,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+          }
+        },
+        {
+          "version": "3.6.8",
+          "publishTimestamp": 1798402055,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+          }
+        },
+        {
           "version": "3.6.7",
           "publishTimestamp": 1798387566,
           "source": {
