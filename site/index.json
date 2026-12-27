@@ -866,10 +866,20 @@
           "skydive"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 13595
+          "npm_weekly_downloads": 15138
         }
       },
       "versions": [
+        {
+          "version": "3.6.6",
+          "publishTimestamp": 1798377773,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+          }
+        },
         {
           "version": "3.6.5",
           "publishTimestamp": 1798303776,
@@ -3665,10 +3675,20 @@
           "credits"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 55744
+          "npm_weekly_downloads": 57705
         }
       },
       "versions": [
+        {
+          "version": "5.43.8",
+          "publishTimestamp": 1798356880,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.5.0-0"
+          }
+        },
         {
           "version": "5.43.7",
           "publishTimestamp": 1798352560,
