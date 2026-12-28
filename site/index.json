@@ -32,10 +32,20 @@
           "codex"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 2692
+          "npm_weekly_downloads": 3121
         }
       },
       "versions": [
+        {
+          "version": "0.2.0-alpha.28",
+          "publishTimestamp": 1798476100,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.3 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-alpha.3 || 0.4.0-rc.1 || >=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0-alpha.27",
           "publishTimestamp": 1798334086,
@@ -866,10 +876,20 @@
           "skydive"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 15138
+          "npm_weekly_downloads": 18379
         }
       },
       "versions": [
+        {
+          "version": "3.7.0",
+          "publishTimestamp": 1798457579,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+          }
+        },
         {
           "version": "3.6.9",
           "publishTimestamp": 1798404945,
@@ -2767,7 +2787,7 @@
           "webrtc"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 37419
+          "npm_weekly_downloads": 39766
         }
       },
       "versions": [
@@ -3685,7 +3705,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 1770
+          "npm_weekly_downloads": 1834
         }
       }
     },
@@ -3715,7 +3735,7 @@
           "credits"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 57705
+          "npm_weekly_downloads": 62493
         }
       },
       "versions": [
