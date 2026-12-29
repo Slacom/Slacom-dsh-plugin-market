@@ -876,10 +876,20 @@
           "skydive"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 18379
+          "npm_weekly_downloads": 21775
         }
       },
       "versions": [
+        {
+          "version": "3.7.1",
+          "publishTimestamp": 1798553501,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+          }
+        },
         {
           "version": "3.7.0",
           "publishTimestamp": 1798457579,
@@ -2787,7 +2797,7 @@
           "webrtc"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 39766
+          "npm_weekly_downloads": 46066
         }
       },
       "versions": [
@@ -3735,7 +3745,7 @@
           "credits"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 62493
+          "npm_weekly_downloads": 67500
         }
       },
       "versions": [
