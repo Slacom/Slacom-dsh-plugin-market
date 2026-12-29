@@ -32,7 +32,7 @@
           "codex"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 3121
+          "npm_weekly_downloads": 3462
         }
       },
       "versions": [
@@ -3705,7 +3705,7 @@
       ],
       "metadata": {
         "sortKeys": {
-          "npm_weekly_downloads": 1834
+          "npm_weekly_downloads": 1945
         }
       }
     },
@@ -3739,6 +3739,16 @@
         }
       },
       "versions": [
+        {
+          "version": "5.43.11",
+          "publishTimestamp": 1798529202,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.5.0-0"
+          }
+        },
         {
           "version": "5.43.10",
           "publishTimestamp": 1798389426,
