@@ -32,10 +32,20 @@
           "codex"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 3826
+          "npm_weekly_downloads": 3889
         }
       },
       "versions": [
+        {
+          "version": "0.2.0-alpha.29",
+          "publishTimestamp": 1798703467,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.3 || 0.2.3-alpha.2 || 0.2.3-alpha.3 || 0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-alpha.3 || 0.4.0-rc.1 || 0.4.0-rc.2 || >=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "0.2.0-alpha.28",
           "publishTimestamp": 1798476100,
@@ -876,7 +886,7 @@
           "skydive"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 24304
+          "npm_weekly_downloads": 28493
         }
       },
       "versions": [
@@ -2807,7 +2817,7 @@
           "webrtc"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 45620
+          "npm_weekly_downloads": 46024
         }
       },
       "versions": [
@@ -3655,13 +3665,46 @@
     },
     {
       "name": "agentero-dsh",
-      "title": "agentero-dsh",
-      "description": "DeepSeek Harness bundle that connects Agentero to dsh",
+      "title": {
+        "en": "Agentero",
+        "zh": "Agentero"
+      },
+      "description": {
+        "en": "Local-first research workbench for DeepSeek Harness: paper library, notes, and PDF reader with translation and annotations.",
+        "zh": "面向 DeepSeek Harness 的本地优先科研工作台：文献库、科研笔记与支持翻译标注的 PDF 阅读器。"
+      },
+      "icon": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQWdlbnRlcm8iPgogIDx0aXRsZT5BZ2VudGVybzwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyNCIgZmlsbD0iI0ZBRjdGMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMiA1MTIpIHNjYWxlKDEuNTIpIHRyYW5zbGF0ZSgtMjkzLjkyIC00MTYuNDgpIj4KICAgIDxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0xNTguMjUsNDkwLjE0YzAsMC00LTctOC4yNS0yNy4yNXMtMTcuMjUtNjYuMTI1LTE3LjI1LTY2LjEyNXMtMjIuNSwyNC4xMjYtMzAuMjUsMjQuNjI1IHMtMTQuMjUtNS44MzMtMTQuNzUtOS40MTdTODEsMzkzLjUxOSw3NS4yNSwzNzcuMDhTNTQuNSwzMjkuMzksNTUuNzUsMzEyLjg5czYuNzUtMjUuMjUsMjItMzAuNzVzMzQuNS0xNC43NSw1MC41LTIzLjI1IHMzNi4xNTUtMTkuNSw1Ni43NS0xOC4yNXMyOC41LDE4LDI4LjUsMThzMzktMTcuNDQ1LDc4LjUtMTguMDk4czc2Ljg3NiwxMy44NDgsNzYuODc2LDEzLjg0OFMzNzgsMjI2LjE0LDQwMi41LDIyNy42NCBzNDguNzUsMTIuNSw3MCwxOC41czYyLDE3LjUsNjIsMzEuNzVzLTQuNSwyOS41LTYuMjUsMzkuNzVzLTE1LjUsMzguMjUtMTksNTFzLTcuMjUsMzIuMjUtMTUuNSwzMXMtMzkuMjUtMjQuNTcyLTM5LjI1LTI0LjU3MiBzLTguMjUsNTIuMDcyLTEyLjI1LDcxLjMyMnMtOS43NCwyOC05Ljc0LDI4czEyLjQ5LDI4Ljc1LDEwLjc0LDQ4LjVzLTE0LjI1LDM1LjI1LTE2LDMzLjI1cy0xMC0xNS0xMC0xNHMtMjUuNzUsNDkuNS04Mi41LDYwIHMtOTQuNSwyLTExOC0xMi41cy0zOS0zOS41LTM5LTM5LjVzLTQuNzUsMTcuMjUtNy43NSwxNnMtMTkuNS0yMi4yNS0yMC0zOS4yNVMxNTguMjUsNDkwLjE0LDE1OC4yNSw0OTAuMTR6Ii8+CiAgICA8cGF0aCBkPSJNMTcwLjY2NywzODkuODA4Yy0wLjM4OCwwLTAuNzgyLTAuMDY1LTEuMTY5LTAuMjAyYy0xLjgyMi0wLjY0Ni0yLjc3Ni0yLjY0Ni0yLjEzLTQuNDY4IGMwLjI4OC0wLjgxMSw3LjI0Ni0xOS45NywyNS41NTctMjkuODNjMS43MDEtMC45MTcsMy44MjQtMC4yNzksNC43NDEsMS40MjJzMC4yOCwzLjgyNC0xLjQyMiw0Ljc0MSBjLTE1Ljk1OSw4LjU5NC0yMi4yMTYsMjUuODMxLTIyLjI3NywyNi4wMDRDMTczLjQ1NywzODguOTEyLDE3Mi4xMDcsMzg5LjgwOCwxNzAuNjY3LDM4OS44MDh6Ii8+CiAgICA8cGF0aCBkPSJNMjI2LjY3LDQzOS44OTFjLTEuMjE0LDAtMi4zOTQtMC42MzMtMy4wNDEtMS43NjFjLTAuOTU5LTEuNjc2LTAuMzgxLTMuODExLDEuMjkxLTQuNzczbDAsMCBjMC4xNS0wLjA4NywxNS4xNDQtOC45MzMsMjMuNTM0LTI4LjM1NWMwLjc2Ni0xLjc3MywyLjgyNS0yLjU5LDQuNjAxLTEuODI1YzEuNzc0LDAuNzY3LDIuNTkxLDIuODI2LDEuODI1LDQuNjAxIGMtOS4zNTQsMjEuNjU1LTI1Ljc3OCwzMS4yNS0yNi40NzMsMzEuNjQ5QzIyNy44NTgsNDM5Ljc0MiwyMjcuMjYsNDM5Ljg5MSwyMjYuNjcsNDM5Ljg5MXoiLz4KICAgIDxwYXRoIGQ9Ik0zNDAuNDk5LDM4OC44OTFjLTAuNDMyLDAtMC44Ny0wLjA4MS0xLjI5Ni0wLjI1Yy0xLjc5NS0wLjcxNi0yLjY3LTIuNzUyLTEuOTU0LTQuNTQ4IGMwLjM5My0wLjk4Myw5LjgwMi0yNC4xODgsMjYuNTIxLTMyLjgxM2MxLjcxNi0wLjg4NywzLjgyOS0wLjIxMiw0LjcxNSwxLjUwNmMwLjg4NywxLjcxOCwwLjIxMiwzLjgyOS0xLjUwNiw0LjcxNSBjLTE0LjQyMSw3LjQ0LTIzLjE0MywyOC45Ny0yMy4yMjksMjkuMTg3QzM0My4yMDQsMzg4LjA1NywzNDEuODg5LDM4OC44OTEsMzQwLjQ5OSwzODguODkxeiIvPgogICAgPHBhdGggZD0iTTM5NS41MDMsNDM1Ljg5Yy0xLjEwNiwwLTIuMTk1LTAuNTIzLTIuODc2LTEuNTAxYy0xLjEwNC0xLjU4Ni0wLjcxMy0zLjc2NywwLjg3My00Ljg3MSBjMC4yNjctMC4xODgsMTcuNjAyLTEyLjUwNSwyMy4wMjUtMzAuMzk0YzAuNTYxLTEuODQ5LDIuNTExLTIuODk2LDQuMzY1LTIuMzM0YzEuODUsMC41NjEsMi44OTUsMi41MTYsMi4zMzQsNC4zNjUgYy02LjE1NywyMC4zMDUtMjQuOTMsMzMuNTUzLTI1LjcyNiwzNC4xMDdDMzk2Ljg5LDQzNS42ODcsMzk2LjE5Myw0MzUuODksMzk1LjUwMyw0MzUuODl6Ii8+CiAgICA8cGF0aCBkPSJNMjE4LjMxOCwzNzcuNzMybDAuMDA0LTAuMDIxYzAsMC0wLjI0NS0wLjA3MS0wLjY3OS0wLjE2NWMtMC4wNTUtMC4wMTItMC4xMTEtMC4wMjMtMC4xNjYtMC4wMzUgYy0wLjM1NC0wLjA3Mi0wLjgxNC0wLjE1Mi0xLjM2OS0wLjIyNWMtMC4xNy0wLjAyMS0wLjMzOS0wLjA0My0wLjUxMS0wLjA2Yy0zLjA3Ni0wLjMzMy04LjQ3MS0wLjMxMi0xNC43MjMsMi40MTQgYy05Ljc1LDQuMjUtMTcuODEzLDEzLjYyNS0xOC44NzUsMTYuNTYzczAuNDM4LDQuMzEzLDIuMTg4LDQuODEzczMuMTI1LTAuNzUsNi4zMTMtMy4zNzVjMi4yNS0xLjg1Myw0Ljc0My0zLjcwMSw2LjAxOS00LjYzMSBjLTAuMTY0LDEuMDQxLTAuMjY5LDIuMTAzLTAuMjY5LDMuMTkzYzAsMTAuNTI4LDcuOTQ3LDE5LjA2MywxNy43NSwxOS4wNjNzMTcuNzUtOC41MzUsMTcuNzUtMTkuMDYzIEMyMzEuNzUsMzg3LjI3NywyMjYuMDMsMzc5LjgwNiwyMTguMzE4LDM3Ny43MzJ6IE0yMDYuMjgzLDM5Ni43NjVjLTIuNjkyLDAtNC44NzUtMi4xODMtNC44NzUtNC44NzVzMi4xODMtNC44NzUsNC44NzUtNC44NzUgczQuODc1LDIuMTgzLDQuODc1LDQuODc1UzIwOC45NzYsMzk2Ljc2NSwyMDYuMjgzLDM5Ni43NjV6Ii8+CiAgICA8cGF0aCBkPSJNNDAzLjY2NywzODguNzQ2Yy0yLjU4My0zLjAyMi0xNC44MzMtMTIuMTg5LTIyLjUtMTMuNDM5Yy01LjY3MS0wLjkyNS0xMS4yNjgsMS4wNi0xMy44MDEsMi4xNTcgYy0wLjE0MywwLjA2LTAuMjgyLDAuMTI0LTAuNDIyLDAuMTg3Yy0wLjYyNCwwLjI4My0wLjk5LDAuNDc3LTAuOTksMC40NzdzMC4wMTYsMC4wMDEsMC4wMiwwLjAwMiBjLTUuNjI0LDIuOTgxLTkuNDc0LDguOTg0LTkuNDc0LDE1LjkxOGMwLDkuOSw3LjgzNSwxNy45MjYsMTcuNSwxNy45MjZzMTcuNS04LjAyNiwxNy41LTE3LjkyNmMwLTEuNzYxLTAuMjU4LTMuNDU4LTAuNzIxLTUuMDY1IGMyLjIwOCwxLjY2OCw1LjYwNCw0LjI0OSw3LjQ3MSw1Ljc0MmMyLjkxNywyLjMzMyw1LjkxOCwzLjE2Nyw3LjA4NCwxLjI1UzQwNi4yNSwzOTEuNzY5LDQwMy42NjcsMzg4Ljc0NnogTTM2Ni40NTIsMzkzLjYyMSBjLTIuNjkyLDAtNC44NzUtMi4xODMtNC44NzUtNC44NzVzMi4xODMtNC44NzUsNC44NzUtNC44NzVzNC44NzUsMi4xODMsNC44NzUsNC44NzVTMzY5LjE0NSwzOTMuNjIxLDM2Ni40NTIsMzkzLjYyMXoiLz4KICAgIDxwYXRoIGQ9Ik0yOTcuNSw0NTUuNjRjMjAsMCwzNi4xMjUsNi4xMjUsMzYuMTI1LDIwLjVzLTExLDI1Ljg3NS0xOC4wNjMsMzEuMTI1cy0xMS42ODgsNy4xMjUtMTEuNjg4LDkuMjVzNS41LDIyLjM3NSwyMy44NzUsMjIuMzc1IHMyNC44NzUtMTAuODc1LDI3LjEyNS0xNnM0LTEwLjg3NSwxMC4yNS05Ljg3NXM1Ljc1LDgsNC4xMjUsMTQuMzc1cy0xNC43NSwyNi0zOC41LDI2cy0zMy4xMS0xNS44NzUtMzMuMTEtMTUuODc1IHMtMTAuMjY1LDE3LjM3NS0zNC44OSwxNy4zNzVzLTM0LjUtMTcuMTI1LTM3Ljc1LTIzLjEyNXMtMS43NS0xNCwzLjUtMTQuODc1czcuMzc1LDIuNzUsOS4xMjUsNi41czcuNSwxNy4xMjUsMjUuNSwxNy4xMjUgUzI4Nyw1MjguMTQsMjg4LjI1LDUyMy4xNHMwLjI1LTcuMzc1LTEuNjI1LTguNXMtMjkuNS0xNy4xMjUtMjkuNS0zNC44NzVTMjc3Ljk0OCw0NTUuNjQsMjk3LjUsNDU1LjY0eiIvPgogICAgPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTTM2OS41LDI1My44OWMwLDAsMTYuMTY2LTI3LjE2NywzNS44MzMtMjcuNXM0Ny4xNjcsMTQsNzUuNjY3LDIxLjY2N3M0OS41LDEyLjUsNTMuNSwzMi4xNjdzLTQuMzMzLDM2LjE2Ny0xMi41LDU0IHMtMTUuNjY2LDQ4LjM3OC0xNy4zMzMsNTQuNTIycy01LjMzNCwxMi45NzctMTMuMzM0LDEzLjMxMXMtMzAuODM0LTE0LjgzMy00NC41LTQzLjY2N3MtMjAuNjY2LTYxLjgzMy0yNS4xNjYtNzQgUzQwOS41LDI2Ni43MjQsNDA5LjUsMjY2LjcyNCIvPgogICAgPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTTIxMi44MzMsMjYxLjIyNGMwLDAsMzcuNjY3LTIxLjMzMyw4Mi44MzMtMjFTMzY5LjUsMjUzLjg5LDM2OS41LDI1My44OSIvPgogICAgPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTTE3NC44MzMsMjgwLjcyNGMwLDAtOS41LDEyLjY2Ny0xNS4zMzMsMzguMTY3cy0xMi44MzMsNTEuMTY5LTIzLjY2Nyw3MC45MThzLTI3LjE2NywzMi43NDgtMzYsMzMuNTgycy0xNC0xMC4zMzMtMTUuMTY3LTE4LjMzMyBzLTMuODMzLTIyLjMzNC05LjgzMy0zNC42NjdTNTYsMzM5LjcyNCw1My41LDMyMS4zOXM0LTM0LjE2NywyMC41LTM5LjVzNDAuMzMzLTE0LjgzMyw1OC0yMy4xNjdzMzUuODMzLTIyLDUzLTE4LjY2NyBzMjcuODMzLDIxLjE2NywyNy44MzMsMjEuMTY3Ii8+CiAgICA8cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNNDQ5Ljk2NSwzNjQuNDg0YzAsMCwzLjkyOCw2NS44MTQtMTguNjg2LDExMy4xMSIvPgogICAgPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTTEzNC42NTUsMzkxLjg5YzAsMCwxMC42MzUsNTguNTIzLDI0LjYxNSw5Ni4wMTIiLz4KICAgIDxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0xODkuMDYzLDQ1OC44MzNjLTExLjcwNCw3LjA5NS0zMy43ODMsMjMuODQ4LTM3LjM5Nyw1MC44OTJjLTUuMTY3LDM4LjY2NywxMCw1Ny42NjcsMTYuODMzLDU5IGMwLjMzMy01LjUsNi44MzMtMjUuNjY2LDguNjY3LTI1LjMzM2MzLjMzMyw3LjY2Niw2LjUsMjkuNSw0NSw0OXM5Mi41LDE5LjY1OSwxMzMuODMzLDQuNDkyczU5LjMwNS00OC43MDQsNjAuOTcyLTU5Ljg3IGM4LjUsNy4zMzQsOS4zNjIsMjEuNjQ2LDEwLjY5NSwyMi4xNDZzMjEuNDA2LTIxLjc1MywxNC01Ny4yNjljLTUuNTAxLTI2LjM3NS0yNC42ODgtNDEuMzIzLTM3LjgwNS00OC45MDMiLz4KICAgIDxwYXRoIGZpbGw9IiNCOTY0NDIiIGQ9Ik0zNzkuMDA2LDMyMy45MjljLTMwLjI2MSwwLTU1Ljk4NCwxOS45ODQtNjUuMDI3LDQ3LjZjLTMuNTE5LTEuODA0LTEwLjY0OS00Ljc2NC0xOS42MDQtNC43NjQgYy04LjUxMSwwLTE2LjE0NSwyLjgzOS0yMC4zNDQsNC43NjVjLTkuODM1LTI2LjEyNy0zNC44MTgtNDQuNzQ0LTY0LjAyNS00NC43NDRjLTM3Ljc3NCwwLTY4LjUwNSwzMS4xMjYtNjguNTA1LDY5LjM4NiBjMCwzOC4yNiwzMC43MzEsNjkuMzg2LDY4LjUwNSw2OS4zODZzNjguNTA1LTMxLjEyNiw2OC41MDUtNjkuMzg2YzAtMy44MjYtMC4zMi03LjU3NS0wLjkxMS0xMS4yMzQgYzMuMTU1LTEuODg0LDkuNTU4LTUuMDQ4LDE3LjAyNi01LjA0OGM3LjYxLDAsMTMuNTM1LDMuNzEsMTYuMjk1LDUuODIxYy0wLjI3MSwyLjQ5OS0wLjQyLDUuMDM0LTAuNDIsNy42MDQgYzAsMzguMjczLDMwLjczMSw2OS4zOTksNjguNTA2LDY5LjM5OWMzNy43NzMsMCw2OC41MDQtMzEuMTI2LDY4LjUwNC02OS4zOTlDNDQ3LjUxLDM1NS4wNTYsNDE2Ljc3OSwzMjMuOTI5LDM3OS4wMDYsMzIzLjkyOXogTTIxMC4wMDUsNDUwLjU1OGMtMjkuNTUsMC01My41MDUtMjQuMzUtNTMuNTA1LTU0LjM4NmMwLTMwLjAzNywyMy45NTUtNTQuMzg2LDUzLjUwNS01NC4zODZjMjkuNTUsMCw1My41MDUsMjQuMzQ5LDUzLjUwNSw1NC4zODYgQzI2My41MSw0MjYuMjA4LDIzOS41NTUsNDUwLjU1OCwyMTAuMDA1LDQ1MC41NTh6IE0zNzkuMDA2LDQ0Ny43MTRjLTI5LjU1MSwwLTUzLjUwNi0yNC4zNS01My41MDYtNTQuMzk5IGMwLTMwLjAzNywyMy45NTUtNTQuMzg2LDUzLjUwNi01NC4zODZjMjkuNTQ5LDAsNTMuNTA0LDI0LjM0OSw1My41MDQsNTQuMzg2QzQzMi41MSw0MjMuMzY1LDQwOC41NTUsNDQ3LjcxNCwzNzkuMDA2LDQ0Ny43MTR6Ii8+CiAgPC9nPgo8L3N2Zz4K",
       "homepage": "https://github.com/poco-ai/Agentero",
       "repository": {
         "url": "https://github.com/poco-ai/agentero-dsh-plugin"
       },
+      "metadata": {
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "agentero",
+          "research",
+          "pdf",
+          "papers",
+          "notes",
+          "citations"
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 1936
+        }
+      },
       "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1798705298,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.0",
           "publishTimestamp": 1797579310,
@@ -3722,12 +3765,7 @@
             "dsh": ">=0.2.1-rc.5 <0.3.0"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 1998
-        }
-      }
+      ]
     },
     {
       "name": "dsh-connect-workbuddy",
@@ -3755,10 +3793,20 @@
           "credits"
         ],
         "sortKeys": {
-          "npm_weekly_downloads": 70605
+          "npm_weekly_downloads": 76798
         }
       },
       "versions": [
+        {
+          "version": "5.43.13",
+          "publishTimestamp": 1798695190,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.5.0-0"
+          }
+        },
         {
           "version": "5.43.12",
           "publishTimestamp": 1798610708,
