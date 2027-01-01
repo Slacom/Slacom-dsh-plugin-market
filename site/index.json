@@ -891,6 +891,16 @@
       },
       "versions": [
         {
+          "version": "3.7.3",
+          "publishTimestamp": 1798744224,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0"
+          }
+        },
+        {
           "version": "3.7.2",
           "publishTimestamp": 1798648370,
           "source": {
